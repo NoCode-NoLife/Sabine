@@ -125,6 +125,7 @@ namespace Sabine.Char.Database
 				cmd.Set("mapId", character.Location.MapId);
 				cmd.Set("x", character.Location.Position.X);
 				cmd.Set("y", character.Location.Position.Y);
+				cmd.Set("dir", 0);
 				cmd.Set("hair", character.HairId);
 				cmd.Set("str", character.Str);
 				cmd.Set("agi", character.Agi);
